@@ -1,26 +1,36 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
-</template>
+   <navbar-top/>
+
+  <MidSite/>
+
+   <SobreMy/>
+
+   <MyPortf/>
+
+   <RodaFooter/>
+
+ </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+ 
+import NavbarTop from './components/NavbarTop.vue';
+import MidSite from './components/MidSite.vue';
+import SobreMy from './components/SobreMy.vue';
+import MyPortf from './components/MyPortf.vue';
+ 
+import RodaFooter from './components/RodaFooter.vue';
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+  NavbarTop,
+  MidSite,
+  SobreMy,
+  MyPortf,
+  RodaFooter
+ 
   }
 }
 </script>
 
-<style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
-}
-</style>
+ 
