@@ -1,36 +1,3 @@
 <template>
-   <navbar-top/>
-
-  <MidSite/>
-
-   <SobreMy/>
-
-   <MyPortf/>
-
-   <RodaFooter/>
-
- </template>
-
-<script>
- 
-import NavbarTop from './components/NavbarTop.vue';
-import MidSite from './components/MidSite.vue';
-import SobreMy from './components/SobreMy.vue';
-import MyPortf from './components/MyPortf.vue';
- 
-import RodaFooter from './components/RodaFooter.vue';
-
-export default {
-  name: 'App',
-  components: {
-  NavbarTop,
-  MidSite,
-  SobreMy,
-  MyPortf,
-  RodaFooter
- 
-  }
-}
-</script>
-
- 
+  <router-view />
+</template>

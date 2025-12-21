@@ -2,15 +2,23 @@
   <nav class="navbar">
     <div class="container">
      <div class="logo-footer">
-          <a href="/"><img src="/img/Gemini_Generated_Image_g5y13gg5y13gg5y1.png" alt="Logo do site" /></a>
+          <a href="/"><img src="/img/Gemini_Generated_Image_g5y13gg5y13gg5y1-removebg-preview.png" alt="Logo do site" /></a>
         </div>
       <button @click="toggleMenu" class="menu-button">
         ☰
       </button>
       <ul :class="['menu', menuOpen ? 'open' : '']">
-        <li><a href="#">Home</a></li>
-        <li><a href="/sobre">Sobre</a></li>
-        <li><a href="#">Contato</a></li>
+        <li><a href="/">Home</a></li>
+        <li>
+            <router-link to="/sobre" class="nav-link">
+              Sobre
+            </router-link>
+          </li>
+            <li>
+            <router-link to="/contato" class="nav-link">
+              Contato
+            </router-link>
+          </li>
       </ul>
     </div>
   </nav>

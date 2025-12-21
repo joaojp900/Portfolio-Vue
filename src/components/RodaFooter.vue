@@ -5,7 +5,7 @@
       <!-- Linha superior -->
       <div class="line-footer top">
         <div class="logo-footer">
-          <img src="/img/Gemini_Generated_Image_g5y13gg5y13gg5y1.png" alt="Logo do site" />
+          <img src="/img/Gemini_Generated_Image_g5y13gg5y13gg5y1-removebg-preview.png" alt="Logo do site" />
         </div>
 
         <div class="btn-social">
@@ -32,8 +32,7 @@
       <!-- Linha inferior -->
       <div class="line-footer bottom">
         <p>
-          <i class="bi bi-envelope"></i>
-          <a href="mailto:joaojpwa@gmail.com">joaojpwa@gmail.com</a>
+          
         </p>
       </div>
 

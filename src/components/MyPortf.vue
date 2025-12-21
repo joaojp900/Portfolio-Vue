@@ -56,12 +56,9 @@
 
                             O dashboard conta com filtros interativos por Estado, possibilitando análises regionais comparativas e leitura aprofundada do desempenho por mercado.</p>
                         </div>
-                     </div>
-
-                   
-                 
-                 
-            </div>
+                 </div>
+            </div><br>
+            <h2 class="titulo">Os projetos acima refletem minha abordagem em dados <span>métricas e tomada de decisão. Outros cases e análises estão disponíveis no meu LinkedIn.</span></h2>
         </div>
     </section>
 
@@ -80,7 +77,7 @@ name: 'MyPortf',
 h2.titulo {
     font-size: 38px;
     text-align: center;
-    color: #000;
+    color:white;
     margin-bottom: 60px;
 }
 
@@ -91,6 +88,7 @@ h2.titulo span {
 /* ===== SECTION ===== */
 section.portfolio {
     padding: 80px 4%;
+    background-color: #333;
 }
 
 /* ===== CONTAINER DOS CARDS ===== */
@@ -119,9 +117,6 @@ section.portfolio .flex {
     
     width: 900px;
     height: 399px;
-    align-content: center;
-    object-fit: cover;           /* impacto visual */
-    object-position: top;        /* prioriza KPIs */
     transition: transform 0.4s ease;
 }
 

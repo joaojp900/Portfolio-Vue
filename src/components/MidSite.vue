@@ -13,10 +13,7 @@
                                  Hoje, aplico esse mindset de forma estratégica, priorizando impacto, eficiência operacional e <br> valor para o negócio.</p>
 
                         </div> <!--Txt-topo-site-->
-                    <div class="img-topo-site">
-                        <img src="/img/imgs.jpg" alt="">
-                        <!--Aqui adiciona imagem-->
-                    </div> 
+                     
                 </div>
             </div><!--Interface-->
         </section><!--topo do site-->
@@ -59,111 +56,172 @@
     </main>
 </template>
 
-<script>
-
-</script>
 
 <style >
-section.topo-do-site{
-    padding: 40px 4%;
-    background-color: #333;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.flex{
+
+main {
+    width: 100%;
+}
+
+.flex {
     display: flex;
 }
-section.top-do-site .flex{
-    align-items: center;
-    justify-content: center;
-    gap: 90px;
-}
-.topo-do-site h1{
-    color:white;
-    font-size: 42px;
-    line-height: 40px;
-}
-.topo-do-site h1 span{
-     color: #00ff08; /*Span */
-}
-p{
-    color: white;
-}
-.topo-do-site .txt-topo-dite p{
-    color: #fff;
-    margin: 0 40px;
-}
-.btn-contato button{
-    margin-top: 25px;
-    padding: 10px 40px;
-    font-size: 18px;
-    font-weight: 600;
-    background-color: white;
-    border: 0;
-    border-radius: 30px;
-    cursor: pointer;
-}
-.btn-contato button:hover{
-    box-shadow: 0px 0px 8px black;
-    transform: scale(1.05);
-}
-.topo-do-site .img-topo-site img{
-    position: relative;
-    animation: flutuar 2s ease-in-out infinite alternate;
-}
-img{
-    margin-left: 50px;
-    max-width: 70%;
-    height: auto;
-    border-radius: 25px;
-}
-@keyframes flutuar{
-    0%{
-        top: 0%;
-    }
-    100%{
-        top: 30px;
-    }
-}
-/*Estilo das Especialidades */
-.especialidades{
+
+/* =========================
+   TOPO DO SITE
+========================= */
+section.topo-do-site {
+    padding: 40px 4%;
     background-color: #333;
-    padding: 40px 4%;
 }
-h2.titulo{
-    color: black;
-    font-size: 38px;
-    text-align: center;
-}
-h2.titulo span{
-    color: #00ff08;
-}
-section.espcialidades{
-    padding: 40px 4%;
-}
-section .especialidades .flex{
+
+.topo-do-site .flex {
+    align-items: center;
+    justify-content: space-between;
     gap: 60px;
 }
 
-.especialidades .especialidades-box{
-    color: #fff;
-    padding: 40px;
-    border-radius:20px ;
-    margin-top: 25px;
+.topo-do-site h1 {
+    color: white;
+    font-size: 42px;
+    line-height: 48px;
 }
-.especialidades .especialidades-box:hover{
-    transform: scale(1.05);
-    box-shadow: 0 0 8px black;
-}
-.especialidades .especialidades-box i{
-    font-size: 70px;
+
+.topo-do-site h1 span {
     color: #00ff08;
 }
-.especialidades .especialidades-box p{
-    font-size: 28px;
-    margin: 15px 0;
+
+.topo-do-site p {
+    color: #fff;
+    font-size: 16px;
+    line-height: 24px;
 }
-header > .interface{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+
+.img-topo-site img {
+    max-width: 420px;
+    width: 100%;
+    border-radius: 25px;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar {
+    from { transform: translateY(0); }
+    to { transform: translateY(20px); }
+}
+
+p{
+ text-align: center;
+}
+
+/* =========================
+   ESPECIALIDADES
+========================= */
+.especialidades {
+    background-color: #333;
+    padding: 40px 4%;
+}
+
+h2.titulo {
+    color: #fff;
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h2.titulo span {
+    color: #00ff08;
+}
+
+.especialidades .flex {
+    gap: 40px;
+}
+
+.especialidades-box {
+    flex: 1;
+    color: #fff;
+    padding: 35px;
+    border-radius: 20px;
+    transition: 0.3s;
+    background-color: #2a2a2a;
+}
+
+.especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #000;
+}
+
+.especialidades-box i {
+    font-size: 60px;
+    color: #00ff08;
+}
+
+.especialidades-box h3 {
+    margin: 20px 0 10px;
+    font-size: 22px;
+}
+
+.especialidades-box p {
+    font-size: 15px;
+    line-height: 22px;
+}
+
+/* =========================
+   RESPONSIVO MOBILE
+========================= */
+@media (max-width: 768px) {
+
+    .flex {
+        flex-direction: column;
+    }
+
+    section.topo-do-site {
+        text-align: center;
+        padding: 30px 6%;
+    }
+
+    .topo-do-site h1 {
+        font-size: 26px;
+        line-height: 32px;
+    }
+
+    .topo-do-site p {
+        font-size: 14px;
+    }
+
+    .img-topo-site img {
+        max-width: 90%;
+        animation: none;
+        margin: 0 auto;
+    }
+
+    h2.titulo {
+        font-size: 26px;
+    }
+
+    .especialidades {
+        padding: 30px 6%;
+    }
+
+    .especialidades-box {
+        padding: 25px;
+        text-align: center;
+    }
+
+    .especialidades-box i {
+        font-size: 48px;
+    }
+
+    .especialidades-box h3 {
+        font-size: 20px;
+    }
+
+    .especialidades-box p {
+        font-size: 14px;
+    }
 }
 </style>
